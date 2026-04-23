@@ -1,19 +1,33 @@
 {
   "name": "marketingskills",
   "owner": {
-    "name": "Corey Haines",
-    "url": "https://corey.co"
+    "name": "Corey Haines"
   },
   "metadata": {
     "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, and growth",
-    "version": "1.8.0",
-    "repository": "https://github.com/coreyhaines31/marketingskills"
+    "version": "1.8.0"
   },
   "plugins": [
     {
       "name": "marketing-skills",
       "description": "38 marketing skills for technical marketers and founders: ASO, CRO, copywriting, cold email, SEO, AI SEO, paid ads, ad creative, churn prevention, pricing strategy, referral programs, revenue operations, sales enablement, customer research, site architecture, and more",
-      "source": ".",
+      "source": "./",
+      "version": "1.8.0",
+      "author": {
+        "name": "Corey Haines"
+      },
+      "homepage": "https://corey.co",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": [
+        "marketing",
+        "cro",
+        "seo",
+        "copywriting",
+        "paid-ads",
+        "growth"
+      ],
       "strict": false,
       "skills": [
         "./skills/ab-test-setup",
